@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "engine": "Metal Predict Nightly Auto-Refresh Pipeline",
-  "last_refreshed_utc": "2026-12-31T23:49:53Z",
-  "last_refreshed_ist": "2027-01-01 05:19:53 IST",
+  "last_refreshed_utc": "2027-01-01T23:58:26Z",
+  "last_refreshed_ist": "2027-01-02 05:28:26 IST",
   "nightly_cron_schedule": "30 18 * * 1-5 (00:00 IST Tue\u2013Sat)",
   "metals": {
     "gold": {
